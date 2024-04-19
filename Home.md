@@ -5,7 +5,7 @@
 <details>
 <summary style="font-size:1.3em; font-weight: bold">Database Schema Tables</summary>
 
-### --------- Users Table
+### ---------> Users Table
 
 | Column Name    | Data Type | Constraints      | Description |
 | -------------- | --------- | ---------------- | ----------- |
@@ -77,7 +77,7 @@
 
 ## API Documentation
 
-## Users
+## _________Users
 https://github.com/appacademy/assessment-for-sprint-13-api-documentation-airbnb/blob/main/API-docs-AirBnB.md
 <details>
 <summary style="font-size:1.3em; font-weight: bold">User Authentication</summary>
@@ -333,7 +333,7 @@ information.
   //# --------------------------------------------------------------
   </details>
 
-## SPOTS
+## _________SPOTS
 
 <!-- //# SPOTS ---------------------------------------- -->
 
@@ -749,7 +749,7 @@ Deletes an existing spot.
 
     </details>
 
-## REVIEWS
+## _________REVIEWS
 
 <!-- //# REVIEWS------------------------------------------------- -->
 
@@ -1133,7 +1133,7 @@ Delete an existing review.
 
   </details>
 
-## BOOKINGS
+## _________BOOKINGS
 
 <!-- //# BOOKINGS------------------------------------------------- -->
 
@@ -1495,7 +1495,7 @@ Delete an existing booking.
 
     </details>
 
-## IMAGES
+## _________IMAGES
 
 <!-- //# IMAGES------------------------------------------------- -->
 
