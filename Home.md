@@ -1,7 +1,6 @@
 # Welcome to the BatBnB wiki!
 
-### AirBnB Clone API
-
+## AirBnB Clone API
 
 <details>
 <summary style="font-size:1.3em; font-weight: bold">Database Schema Tables</summary>
