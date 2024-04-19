@@ -1,11 +1,7 @@
-Welcome to the fullStackBNB wiki!
-`<!-- # `<name of application here>` -->
+Welcome to the BatBnB wiki!
 
 ## Jono AirBnB API Project
 
-## Database Schema Design
-
-![airbnbSchema](./images/schema-API-Project.png)
 
 <details>
 <summary style="font-size:1.3em; font-weight: bold">Database Schema Tables</summary>
