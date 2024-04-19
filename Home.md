@@ -5,7 +5,7 @@
 <details>
 <summary style="font-size:1.3em; font-weight: bold">Database Schema Tables</summary>
 
-### Users Table
+### ---------> Users Table
 
 | Column Name    | Data Type | Constraints      | Description |
 | -------------- | --------- | ---------------- | ----------- |
@@ -18,7 +18,7 @@
 | createdAt      | DATE      | not null         |             |
 | updatedAt      | STRING    | not null         |             |
 
-### Spots Table
+### ---------> Spots Table
 
 | Column Name | Data Type | Constraints   | Description |
 | ----------- | --------- | ------------- | ----------- |
@@ -36,7 +36,7 @@
 | createdAt   | DATE      | not null      |             |
 | updatedAt   | DATE      | not null      |             |
 
-### Bookings Table
+### ---------> Bookings Table
 
 | Column Name | Data Type | Constraints   | Description |
 | ----------- | --------- | ------------- | ----------- |
