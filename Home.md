@@ -1,6 +1,6 @@
-Welcome to the BatBnB wiki!
+### Welcome to the BatBnB wiki!
 
-## Jono AirBnB API Project
+# AirBnB Clone API
 
 
 <details>
