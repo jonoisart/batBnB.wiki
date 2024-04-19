@@ -5,7 +5,7 @@
 <details>
 <summary style="font-size:1.3em; font-weight: bold">Database Schema Tables</summary>
 
-### ---------> Users Table
+### --------- Users Table
 
 | Column Name    | Data Type | Constraints      | Description |
 | -------------- | --------- | ---------------- | ----------- |
