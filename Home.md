@@ -60,7 +60,7 @@
 | createdAt   | DATE      |               |             |
 | updatedAt   | DATE      | not null      |             |
 
-### Images Table
+### Images Table (Polymorphic)
 
 | Column Name   | Data Type | Constraints | Description                   |
 | ------------- | --------- | ----------- | ----------------------------- |
